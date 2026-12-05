@@ -5,7 +5,7 @@ Personal website for Henrik Helmers: plain HTML and CSS, no build step. Visitors
 - `index.html` – front page
 - `style.css` – shared styles, themed from `--color` with OKLCH
 - `theme.js` – applies the stored color; loaded in `<head>` on every page
-- `photoreplace/`, `filmgrain/`, `starsona/` – app pages
+- `photoreplace/`, `filmgrain/`, `starsona/`, `hoylys/` – app pages
 - `resume/` – CV with old icons and widgets, given a CRT look by `sankara.js`
 - `privacy/` – privacy policy
 
