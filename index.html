@@ -46,9 +46,10 @@
   </footer>
 
   <script>
-    // readColor, saveColor and applyColor come from theme.js
+    // defaultColor, readColor, saveColor and applyColor come from theme.js
     const select = document.querySelector("#color");
     select.value = readColor();
+    select.value ||= defaultColor;
     select.onchange = () => {
       saveColor(select.value);
       applyColor(select.value);

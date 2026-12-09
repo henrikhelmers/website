@@ -4,7 +4,7 @@ const defaultColor = "#F0EEE9";
 function readColor() {
   try {
     const color = localStorage.getItem("color");
-    return ["#6667AB", "www"].includes(color) ? color : defaultColor;
+    return color === "www" || CSS.supports("color", color) ? color : defaultColor;
   } catch {
     return defaultColor;
   }
