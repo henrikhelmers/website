@@ -24,6 +24,22 @@ p, li {
   text-wrap: pretty;
 }
 
+@media (prefers-reduced-motion: no-preference) {
+  :root {
+    interpolate-size: allow-keywords;
+  }
+
+  details::details-content {
+    block-size: 0;
+    overflow: clip;
+    transition: block-size .2s, content-visibility .2s allow-discrete;
+  }
+
+  details[open]::details-content {
+    block-size: auto;
+  }
+}
+
 html.theme-www body {
   background: url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABcXFxkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRn/wQARCABkAGQDABEAAREAAhEA/8QAOAABAQEBAAAAAAAAAAAAAAAAAAECBhABAAMAAgEDBQEAAAAAAAAAAAERITFBUWFxgQISMkKhsf/aAAwDAAABAAIAAD8A6WGxQFAEqOgUE6BQSwUABBLUVBMAxRUAEmulFAAQLAUEBQQSPIGqKCRE+UClFpAqQSZmQM8gqhNIAJvwACqJMgAoJHGoFb+QHQKCXqhNA1ESgzWqGAoJe+UFiwSlFvEE9VD1AqKABa1BPkDtRQAAASOQW4QS7UWOEBQA6QI+7rhAaEwFABOAVBOFAFqEEqlFAAi0BQAQASIUMA0FQSOFDsFBOwW0oKwCvICgACRUagaoaBfr+yC9AlzQChQAL8IJU2CqAJ7guoCgACf6CgAlgX2BMgbQKgAAAk0oqAoIJMwCqAJ2C9ICiVgKgn8AqPcFBMUUEoFnmkBRI0FiEEUWUCAQClAEman6eEFibkFmPcH/2Q==);
 }
