@@ -7,6 +7,7 @@ Personal website for Henrik Helmers: plain HTML and CSS, no build step. Visitors
 - `theme.js` – applies the stored color; loaded in `<head>` on every page
 - `photoreplace/`, `filmgrain/`, `starsona/`, `hoylys/` – app pages
 - `privacy/` – privacy policy
+- `work/photoreplace/privacy/` – redirect to it from the App Store page of film & grain, until version 2.1 is out
 
 Run locally with `python3 -m http.server` and open http://localhost:8000.
 
