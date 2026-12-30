@@ -5,7 +5,7 @@ Personal website for Henrik Helmers: plain HTML and CSS, no build step. Visitors
 - `index.html` – front page
 - `style.css` – shared styles, themed from `--color` with OKLCH
 - `theme.js` – applies the stored color; loaded in `<head>` on every page
-- `photoreplace/`, `filmgrain/`, `starsona/`, `hoylys/` – app pages
+- `photoreplace/`, `filmgrain/`, `starsona/`, `hoylys/`, `hesje/`, `hevd/`, `hugin/` – app pages
 - `privacy/` – privacy policy
 - `work/photoreplace/privacy/` – redirect to it from the App Store page of film & grain, until version 2.1 is out
 
